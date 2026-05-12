@@ -49,7 +49,7 @@ File → Save a copy in GitHub → pilih repo kelompok Anda → commit
 Atau, clone repo dan buka file `.ipynb` langsung dari Colab:
 
 ```python
-!git clone https://github.com/<org>/<nama-repo-kelompok>.git
+!git clone https://github.com/UBM-ML/<nama-repo-kelompok>.git
 %cd <nama-repo-kelompok>
 ```
 
